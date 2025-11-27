@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Real Estate Landing</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <meta name="description" content="Find premium properties tailored to your lifestyle and budget." />
+</head>
+<body>
+  <header class="container header">
+    <div class="logo">Estate<span>Pro</span></div>
+    <nav class="nav">
+      <a href="#hero">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#testimonials">Testimonials</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="hero" class="hero">
+    <div class="hero-content container">
+      <h1>Your Dream Home Awaits</h1>
+      <p>Find premium properties tailored to your lifestyle and budget.</p>
+      <a href="#contact" class="btn">Get in Touch</a>
+    </div>
+  </section>
+
+  <section id="about" class="section container">
+    <div class="section-header">
+      <h2>About Us</h2>
+      <p>We connect buyers with top properties across the city.</p>
+    </div>
+    <div class="about-grid">
+      <div>
+        <h3>Trusted Agents</h3>
+        <p>Our experienced team ensures a smooth buying or renting process.</p>
+      </div>
+      <div>
+        <h3>Prime Locations</h3>
+        <p>Curated listings in the most sought-after neighborhoods.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <h2>Our Services</h2>
+        <p>End-to-end support for buyers, sellers, and renters.</p>
+      </div>
+      <div class="cards">
+        <div class="card">
+          <h3>Buy Property</h3>
+          <p>Find the perfect home that matches your needs.</p>
+        </div>
+        <div class="card">
+          <h3>Sell Property</h3>
+          <p>List and sell quickly with market-driven pricing.</p>
+        </div>
+        <div class="card">
+          <h3>Rentals</h3>
+          <p>Discover comfortable rentals in prime locations.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="testimonials" class="section container">
+    <div class="section-header">
+      <h2>What Clients Say</h2>
+      <p>Real words from happy homeowners.</p>
+    </div>
+    <div class="testimonials">
+      <blockquote>
+        “EstatePro made buying our first home effortless.” 
+        <cite>— Sarah & James</cite>
+      </blockquote>
+      <blockquote>
+        “Professional, responsive, and great results.” 
+        <cite>— David K.</cite>
+      </blockquote>
+    </div>
+  </section>
+
+  <section id="contact" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <h2>Contact Us</h2>
+        <p>Have questions? Send us a message.</p>
+      </div>
+      <form class="contact-form" action="#" method="post">
+        <div class="form-row">
+          <input type="text" name="name" placeholder="Your Name" required />
+          <input type="email" name="email" placeholder="Email Address" required />
+        </div>
+        <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> EstatePro. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
